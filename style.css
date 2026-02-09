@@ -1,0 +1,132 @@
+
+.sn-pro-uniquifier{
+  font-family: "SN Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+a:hover{
+    opacity: 60%;
+}
+
+h1{
+    text-align: center;
+    font-size:3em;
+}
+/*--------------------------------------------------header--------------------------------*/
+header{
+    text-align: right;
+}
+
+header, footer{
+    background-color: white;
+}
+
+.logo{
+    width:80px; 
+}
+/*--------------------------------------------------body-----------------------------------*/
+
+body{
+    background-image: url(image6.jpg);
+
+    color:white;
+    font-size: 1.2em;
+}
+.accueil{
+    width: 600px;  
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    margin: auto;
+}
+
+.nos_services{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 60px;
+}
+
+main{
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+/*-------------------------------------------formulaire---------------------------------------*/
+
+form{
+  width: 100%;
+}
+.presentation{
+  display: flex;
+  flex-direction: column;   /* empile les lignes */
+  align-items: center;
+  gap: 20px;
+  width: 50%;
+  margin: auto;
+  color: white;
+}
+
+/* ligne Nom + Email */
+.ligne{
+  display: flex;
+  gap: 20px;
+  width: 70%;
+  margin:auto;
+}
+
+/* champs Nom / Email */
+.champ-aligne{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.Message{
+  width: 70%;
+  margin:auto;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 6px;
+  border: none;
+}
+
+input{
+  height:40px;
+  height:40px;
+}
+
+textarea{
+  width: 100%;
+  border-radius: 6px;
+  border:none;
+}
+
+.envoyer{
+  margin-top:20px;
+  display: inline-block;
+  background-color:#433369;
+  border-radius: 20px;
+  padding: 15px 25px;
+  text-align: center;
+}
+
+.envoyer:hover{
+  opacity:70%;
+}
+
+
+input [type="submit"]{
+  background-color: rgb(87, 38, 122);
+  color: white;
+ 
+}
+/*--------------------------------------------------footer------------------------------*/
+footer{
+    text-align: right;
+}
